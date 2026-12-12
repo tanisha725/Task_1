@@ -1,0 +1,23 @@
+{
+  "belt_corners": [
+    [
+      150,
+      150
+    ],
+    [
+      520,
+      128
+    ],
+    [
+      600,
+      292
+    ],
+    [
+      70,
+      322
+    ]
+  ],
+  "belt_length_cm": 120.0,
+  "belt_width_cm": 40.0,
+  "count_line_fraction": 0.6
+}

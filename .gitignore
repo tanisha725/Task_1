@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated outputs (recreate with the commands in README.md)
+outputs/
+sample_data/*.mp4
+*.avi
+*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
