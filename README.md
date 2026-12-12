@@ -1,11 +1,10 @@
-# Guardex Computer Vision Assignment
+# Guardex Computer Vision Assignment: Task 1
 
 Lightweight computer vision for factory CCTV: solutions designed to run in real time on a CPU, using the fixed, low-resolution, imperfect cameras that plants already have.
 
 | Task | Problem | Folder |
 |------|---------|--------|
 | 1 | Count objects on a conveyor belt and measure each object's speed and the belt's speed, live | [`task1/`](task1/README.md) |
-| 2 | *To be added* | `task2/` |
 
 ---
 
@@ -40,8 +39,8 @@ Lightweight computer vision for factory CCTV: solutions designed to run in real 
 Requires Python 3.9 or newer.
 
 ```bash
-git clone <repository-url>
-cd guardex-computer-vision
+git clone https://github.com/tanisha725/Task_1.git
+cd Task_1
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -70,13 +69,12 @@ python task1/main.py --source 0 --config task1/config.json
 ## Repository structure
 
 ```
-guardex-computer-vision/
+Task_1/
 ├── task1/
 │   ├── main.py               # the conveyor monitor
 │   ├── make_test_video.py    # synthetic test video with ground truth
 │   ├── evaluate.py           # measures accuracy against the ground truth
 │   └── README.md
-├── task2/                    # to be added
 ├── sample_data/              # test config, ground truth and a sample frame
 ├── requirements.txt
 └── README.md
@@ -84,7 +82,7 @@ guardex-computer-vision/
 
 Generated videos and logs go to `outputs/` and are not committed. The test video is recreated with one command.
 
-## Limitations and future work (Task 1)
+## Limitations and future work
 
 - Objects must differ in colour or brightness from the belt. A belt-coloured object isn't detected.
 - Identical boxes pressed together with no visible seam are counted as one.
